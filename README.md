@@ -1,5 +1,7 @@
 # EcoThrottle-Wokwi
 
+link project wokwi: https://wokwi.com/projects/483541954172645377
+
 ECO-THROTTLE adalah simulasi unit informasi pengemudi dan proteksi arus berlebih (over current) untuk kendaraan listrik hemat energi KHAD TEAM UMY. Pada mobil hemat energi kategori listrik (Kontes Mobil Hemat Energi), bukaan pedal gas (throttle) menentukan besarnya arus listrik yang ditarik motor dari baterai. Arus yang terlalu tinggi dapat memicu panas berlebih, mempercepat degradasi baterai, serta memboroskan energi yang seharusnya dipakai untuk menempuh jarak sejauh mungkin.
 Karena simulasi dijalankan sepenuhnya di browser menggunakan Wokwi Simulator tanpa baterai maupun sensor arus fisik, besarnya arus baterai dihitung secara matematis dari bukaan throttle dengan model arus puncak 30,0 A (di throttle 100%) disertai efek lag bertahap untuk meniru inersia motor listrik. Seluruh logika sistem ditulis dengan pemrograman Arduino (C++) pada ESP32 dengan struktur kode modular dan penjadwalan non-blocking berbasis millis().
 
